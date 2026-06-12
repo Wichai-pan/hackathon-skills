@@ -7,7 +7,7 @@ This file provides guidance to Claude Code when working with code in this reposi
 **hackathon-skills** — a collection of agent skills that turn the consensus winning-hackathon workflow (track selection → pitch-first planning → scope-capped MVP build → rubric alignment → demo/deck → freeze and submit) into enforced process gates. Installable via:
 
 ```bash
-npx skills add a-green-hand-jack/hackathon-skills -g -a codex claude-code -y
+npx skills add Wichai-pan/hackathon-skills -g -a codex claude-code -y
 ```
 
 All files are instruction documents for AI agents — not executable code.

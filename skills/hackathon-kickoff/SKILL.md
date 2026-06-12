@@ -52,7 +52,7 @@ Batch-ask ALL missing fields in ONE round. Write answers to `memory/event.yaml` 
 3. **Write HACKATHON.md** with remaining hours, roles line, and `Next gate: track selection (target T0+1h)`.
 4. **Git init + first commit** on `main`; if the user provides a remote, add it and push so teammates can clone.
 5. **Brief the team** (final output): one paragraph — repo path, deadline in UTC and local time, freeze time, the next two gates (track selection, pitch lock), and the clone/install commands for teammates:
-   - `npx skills add a-green-hand-jack/hackathon-skills -g -y`
+   - `npx skills add Wichai-pan/hackathon-skills -g -y`
    - `git clone <remote>`
 
 ## Hard Constraints

@@ -11,7 +11,7 @@ Built on three mechanisms most teams lack under pressure:
 ## Install
 
 ```bash
-npx skills add a-green-hand-jack/hackathon-skills -g -a codex claude-code -y
+npx skills add Wichai-pan/hackathon-skills -g -a codex claude-code -y
 ```
 
 Each teammate installs once before the event. All shared state then lives in the per-event project repo (created by `hackathon-kickoff`) and syncs via plain git.
