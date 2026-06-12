@@ -1,0 +1,69 @@
+schema_version: "1.0"
+description: >
+  Canonical taxonomy of hackathon-skills. Checked by scripts/validate_skills.py.
+  role: router | leaf
+  phase: setup | ideation | planning | build | judging | delivery | closeout | post
+  time_window: when in the event timeline this skill normally runs
+  freeze_legal: may run inside the code-freeze window
+
+skills:
+  hackathon-router:
+    role: router
+    phase: any
+    time_window: any
+    freeze_legal: true
+  hackathon-kickoff:
+    role: leaf
+    phase: setup
+    time_window: T0
+    freeze_legal: false
+  hackathon-track-selector:
+    role: leaf
+    phase: ideation
+    time_window: T0..T+2h
+    freeze_legal: false
+  hackathon-pitch-planner:
+    role: leaf
+    phase: planning
+    time_window: T+1h..T+3h
+    freeze_legal: false
+  hackathon-team-board:
+    role: leaf
+    phase: build
+    time_window: build
+    freeze_legal: false
+  hackathon-mvp-scaffolder:
+    role: leaf
+    phase: build
+    time_window: T+3h..
+    freeze_legal: false
+  hackathon-scope-guard:
+    role: leaf
+    phase: build
+    time_window: any
+    freeze_legal: false
+  hackathon-rubric-judge:
+    role: leaf
+    phase: judging
+    time_window: mid..freeze
+    freeze_legal: true
+  hackathon-demo-builder:
+    role: leaf
+    phase: delivery
+    time_window: T-6h..
+    freeze_legal: true
+  hackathon-deck-builder:
+    role: leaf
+    phase: delivery
+    time_window: T-6h..
+    freeze_legal: true
+  hackathon-closer:
+    role: leaf
+    phase: closeout
+    time_window: T-3h..deadline
+    freeze_legal: true
+  hackathon-retro:
+    role: leaf
+    phase: post
+    time_window: post-event
+    freeze_legal: true

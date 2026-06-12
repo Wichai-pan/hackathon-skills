@@ -1,0 +1,28 @@
+schema: 1
+event:
+  name: "{{EVENT_NAME}}"
+  deadline_utc: "{{DEADLINE_UTC}}"   # ISO8601, e.g. 2026-06-14T17:00:00Z
+  freeze_hours: 3                    # code-freeze window before deadline
+  phase: setup                       # setup | ideation | build | freeze | submitted
+  submission_url: "{{SUBMISSION_URL}}"
+  demo_minutes: 3
+tracks: []
+  # - name: ""
+  #   prizes: ""
+  #   judges: ""
+  #   notes: ""
+selected_track: ""
+rubric:
+  criteria: []
+  # - name: ""
+  #   weight: ""
+  #   notes: ""
+team:
+  members: []
+  # - name: ""
+  #   skills: ""
+  #   role: ""        # presenter | frontend | backend | agent-ops
+stack:
+  language: "{{STACK_LANGUAGE}}"
+  frontend: "{{STACK_FRONTEND}}"
+  deploy_target: "{{DEPLOY_TARGET}}"  # vercel | cloudflare | local | TBD
